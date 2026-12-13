@@ -1,3 +1,5 @@
+![Blast — Local HTTPS for development](.github/cover.png)
+
 # ⚡ Blast
 
 Zero-config local HTTPS reverse proxy for development.
